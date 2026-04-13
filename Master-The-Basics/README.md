@@ -1,0 +1,1 @@
+This folder is just a preparation step. We go through basic js related knowledge so that our dsa journey goes well.
